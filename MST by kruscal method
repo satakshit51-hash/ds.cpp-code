@@ -34,3 +34,6 @@ int main(){
     cout<<"Total MST weight= "<<mstweight<<"\n";
     return 0;
 }
+
+
+//input shld be in sorted order orelse the output will be wrong
